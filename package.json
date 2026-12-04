@@ -1,0 +1,20 @@
+{
+  "name": "boardwalk-plugin-test-electricity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter for a Boardwalk dataset-release plugin.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18 <23" },
+  "scripts": {
+    "build:plugin": "node scripts/build-plugin.mjs",
+    "make:feed": "node scripts/make-feed.mjs",
+    "validate:feed": "node scripts/validate-feed.mjs",
+    "check:host": "node scripts/check-host-validators.mjs",
+    "test": "node --test test/feed.test.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}
